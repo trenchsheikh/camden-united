@@ -24,6 +24,7 @@ function LeagueTable({ id, data }) {
           <p className="text-gray-500 text-sm mt-1">{data?.division || 'League standings'} · 2026/27 season</p>
         </div>
         <div className="text-xs text-gray-500 text-right">
+          {data?.sourceCheckedOn && <p>Source checked {data.sourceCheckedOn.split('-').reverse().join('/')}</p>}
           {data?.sourceUpdatedAt && <p>League updated {new Date(data.sourceUpdatedAt + 'T12:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</p>}
           {updated && <p>Synced {updated} UK</p>}
         </div>
@@ -78,11 +79,11 @@ function LeagueTable({ id, data }) {
         {data?.source && (
           <a href={data.source} target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-primary hover:text-gray-900 text-sm font-medium underline underline-offset-4">
-            {id === 'first' ? 'Standings source: NonLeagueMatters' : 'View official league table'}
+            {id === 'first' && data.source !== data.officialSource ? 'Standings source: NonLeagueMatters' : 'View official league table'}
             <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
           </a>
         )}
-        {data?.officialSource && (
+        {data?.officialSource && data.officialSource !== data.source && (
           <a href={data.officialSource} target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-gray-600 hover:text-primary text-sm underline underline-offset-4">
             Official Mitoo league table <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
