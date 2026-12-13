@@ -23,7 +23,7 @@
         "date": "Saturday, 19 December 2026",
         "home": "Apollo London",
         "away": "Camden United",
-        "kickoff": "2:00 PM",
+        "kickoff": null,
         "venue": "Away",
         "competition": "Premier Division",
         "played": false,
@@ -355,6 +355,21 @@
         "competition": "Premier Division",
         "played": true,
         "source": "https://www.nonleaguematters.co.uk/divisions/62/"
+      },
+      {
+        "id": "first-2026-12-12-lbs-lions",
+        "team": "first",
+        "dateISO": "2026-12-12",
+        "date": "Saturday, 12 December 2026",
+        "home": "LBS Lions",
+        "away": "Camden United",
+        "homeScore": 1,
+        "awayScore": 5,
+        "venue": "Away",
+        "ground": "Gunnersbury Park Sports Hub",
+        "competition": "Premier Division",
+        "played": true,
+        "source": "https://mitoofootball.com/FixtResMonth.cfm?DivisionID=64&LeagueCode=MDX2026&MonthNo=12&TblName=Matches"
       }
     ],
     "midweek": [
@@ -623,12 +638,6 @@
       "dateISO": "2026-12-10",
       "home": "Camden United",
       "away": "Karakocan"
-    },
-    {
-      "team": "first",
-      "dateISO": "2026-12-12",
-      "home": "LBS Lions",
-      "away": "Camden United"
     }
   ]
 }
