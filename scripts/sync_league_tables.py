@@ -278,6 +278,57 @@ def parse_first_team_table():
     return rows, published_day.isoformat()
 
 
+def parse_official_mitoo(body):
+    """Read the official 2026/27 Premier Division table, including GF/GA."""
+    soup = BeautifulSoup(body, "html.parser")
+    page = soup.get_text(" ", strip=True)
+    if not re.search(r"2026\s*-\s*2027", page) or not re.search(r"Premier Division\s*:\s*League Table", page, re.I):
+        raise ValueError("Mitoo season or division could not be confirmed")
+    for table in soup.find_all("table"):
+        rows = []
+        for tr in table.find_all("tr"):
+            cells = [cell.get_text(" ", strip=True) for cell in tr.find_all("td", recursive=False)]
+            cells = [cell for cell in cells if cell]
+            if len(cells) != 9 or not all(re.fullmatch(r"[+-]?\d+", c) for c in cells[1:]):
+                continue
+            name = cells[0]
+            p, w, d, l, gf, ga, gd, pts = map(int, cells[1:])
+            if p != w + d + l or gf - ga != gd:
+                raise ValueError("Inconsistent official Mitoo row")
+            rows.append(dict(position=len(rows)+1, name=name, played=p, won=w, drawn=d, lost=l,
+                             goalsFor=gf, goalsAgainst=ga, goalDifference=gd, points=pts))
+        if len(rows) == 16 and any(r["name"].casefold() == "camden united" for r in rows):
+            validate_first_team_rows(rows)
+            return rows
+    raise ValueError("Official Mitoo table could not be safely parsed")
+
+
+def first_team_snapshot(current):
+    """Prefer the official source and never replace a newer snapshot with an older one."""
+    try:
+        response = requests.get(MITOO, timeout=25, headers={"User-Agent": UA})
+        response.raise_for_status()
+        rows = parse_official_mitoo(response.text)
+        source = MITOO
+        source_date = None
+    except (requests.RequestException, ValueError) as exc:
+        print(f"Official Mitoo unavailable: {exc}", file=sys.stderr)
+        rows, source_date = parse_first_team_table()
+        source = NLM
+    previous = next((r for r in current.get("rows", []) if r["name"].casefold() == "camden united"), None)
+    candidate = next(r for r in rows if r["name"].casefold() == "camden united")
+    if previous and candidate["played"] < previous["played"]:
+        raise ValueError("Source has fewer played Camden matches than last verified table; keeping newer records")
+    if source == NLM and current.get("source") == MITOO and candidate["played"] <= (previous or {}).get("played", 0):
+        raise ValueError("Fallback source is not newer than the official snapshot")
+    if source_date and current.get("sourceUpdatedAt") and source_date < current["sourceUpdatedAt"]:
+        raise ValueError("Fallback publication date is older than the saved table")
+    snapshot = {"division": "Premier Division", "source": source, "officialSource": MITOO, "rows": rows}
+    if source_date:
+        snapshot["sourceUpdatedAt"] = source_date
+    return snapshot
+
+
 def sync():
     # A manual dispatch may be used for testing, but never runs outside Sunday.
     if NOW.weekday() != 6 or NOW.hour < 20:
@@ -292,18 +343,13 @@ def sync():
     changed = False
     errors = {}
     try:
-        first_rows, source_date = parse_first_team_table()
         current = data["teams"]["first"]
-        snapshot = {
-            "division": "Premier Division",
-            "source": NLM,
-            "officialSource": MITOO,
-            "sourceUpdatedAt": source_date,
-            "rows": first_rows,
-        }
+        snapshot = first_team_snapshot(current)
+        first_rows = snapshot["rows"]
+        source_date = snapshot.get("sourceUpdatedAt", "official Mitoo")
         existing = {k: current.get(k) for k in snapshot}
         if snapshot != existing or not current.get("updatedAt"):
-            data["teams"]["first"] = {**snapshot, "updatedAt": NOW.isoformat()}
+            data["teams"]["first"] = {**snapshot, "updatedAt": NOW.isoformat(), "sourceCheckedOn": TODAY}
             changed = True
         camden = next(x for x in first_rows if x["name"].casefold() == "camden united")
         print(f"first: {len(first_rows)} clubs; Camden {camden['position']}th/rd place, {camden['points']} points, source {source_date}")
