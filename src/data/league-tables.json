@@ -1,112 +1,112 @@
 {
-  "updatedAt": "2026-11-15T21:03:42.962400+00:00",
+  "updatedAt": "2026-12-13T03:08:00Z",
   "lastSuccessfulSunday": "2026-11-15",
   "teams": {
     "first": {
       "division": "Premier Division",
       "source": "https://www.nonleaguematters.co.uk/divisions/62/",
       "officialSource": "https://mitoofootball.com/LeagueTab.cfm?TblName=Matches&DivisionID=64&LeagueCode=MDX2026",
-      "sourceUpdatedAt": "2026-11-14",
+      "sourceUpdatedAt": "2026-12-09",
       "rows": [
         {
           "position": 1,
           "name": "Camden United",
-          "played": 14,
-          "won": 11,
+          "played": 16,
+          "won": 13,
           "drawn": 2,
           "lost": 1,
-          "goalDifference": 45,
-          "points": 35
+          "goalDifference": 47,
+          "points": 41
         },
         {
           "position": 2,
           "name": "Whistlers",
-          "played": 13,
-          "won": 10,
-          "drawn": 1,
-          "lost": 2,
-          "goalDifference": 23,
-          "points": 31
+          "played": 17,
+          "won": 11,
+          "drawn": 2,
+          "lost": 4,
+          "goalDifference": 24,
+          "points": 35
         },
         {
           "position": 3,
-          "name": "Sporting Duet Academy",
-          "played": 14,
-          "won": 8,
-          "drawn": 2,
-          "lost": 4,
-          "goalDifference": 13,
-          "points": 26
+          "name": "Hayes & Hillingdon",
+          "played": 13,
+          "won": 9,
+          "drawn": 3,
+          "lost": 1,
+          "goalDifference": 24,
+          "points": 30
         },
         {
           "position": 4,
-          "name": "Kodak Harrow",
-          "played": 13,
-          "won": 8,
-          "drawn": 0,
-          "lost": 5,
-          "goalDifference": 1,
-          "points": 24
+          "name": "Sporting Duet Academy",
+          "played": 16,
+          "won": 9,
+          "drawn": 3,
+          "lost": 4,
+          "goalDifference": 14,
+          "points": 30
         },
         {
           "position": 5,
-          "name": "Wood Lane",
-          "played": 10,
-          "won": 7,
-          "drawn": 2,
-          "lost": 1,
-          "goalDifference": 20,
-          "points": 23
+          "name": "Kodak Harrow",
+          "played": 16,
+          "won": 9,
+          "drawn": 0,
+          "lost": 7,
+          "goalDifference": -1,
+          "points": 27
         },
         {
           "position": 6,
-          "name": "Harrow United",
-          "played": 13,
-          "won": 6,
-          "drawn": 4,
-          "lost": 3,
-          "goalDifference": 10,
-          "points": 22
+          "name": "Wood Lane",
+          "played": 11,
+          "won": 8,
+          "drawn": 2,
+          "lost": 1,
+          "goalDifference": 22,
+          "points": 26
         },
         {
           "position": 7,
-          "name": "Hayes & Hillingdon",
-          "played": 9,
+          "name": "Harrow United",
+          "played": 14,
           "won": 6,
-          "drawn": 2,
-          "lost": 1,
-          "goalDifference": 17,
-          "points": 20
+          "drawn": 5,
+          "lost": 3,
+          "goalDifference": 10,
+          "points": 23
         },
         {
           "position": 8,
           "name": "Kensington Dragons",
-          "played": 11,
-          "won": 5,
-          "drawn": 0,
+          "played": 13,
+          "won": 6,
+          "drawn": 1,
           "lost": 6,
-          "goalDifference": 7,
-          "points": 15
+          "goalDifference": 9,
+          "points": 19
         },
         {
           "position": 9,
           "name": "Hayes & Yeading B",
-          "played": 15,
-          "won": 4,
-          "drawn": 3,
-          "lost": 8,
-          "goalDifference": -21,
-          "points": 15
+          "played": 18,
+          "won": 5,
+          "drawn": 4,
+          "lost": 9,
+          "goalDifference": -18,
+          "points": 19
         },
         {
           "position": 10,
           "name": "Stonewall",
-          "played": 12,
+          "played": 15,
           "won": 4,
-          "drawn": 2,
-          "lost": 6,
-          "goalDifference": -5,
-          "points": 14
+          "drawn": 4,
+          "lost": 7,
+          "goalDifference": -8,
+          "points": 16
         },
         {
           "position": 11,
@@ -121,55 +121,55 @@
         {
           "position": 12,
           "name": "Camden & Islington United",
-          "played": 10,
+          "played": 12,
           "won": 3,
           "drawn": 3,
-          "lost": 4,
-          "goalDifference": -2,
+          "lost": 6,
+          "goalDifference": -7,
           "points": 12
         },
         {
           "position": 13,
           "name": "Apollo London",
-          "played": 15,
+          "played": 17,
           "won": 4,
           "drawn": 0,
-          "lost": 11,
-          "goalDifference": -20,
+          "lost": 13,
+          "goalDifference": -25,
           "points": 12
         },
         {
           "position": 14,
           "name": "Explorers",
-          "played": 9,
-          "won": 2,
-          "drawn": 0,
+          "played": 11,
+          "won": 3,
+          "drawn": 1,
           "lost": 7,
-          "goalDifference": -15,
-          "points": 6
+          "goalDifference": -14,
+          "points": 10
         },
         {
           "position": 15,
           "name": "LBS Lions",
-          "played": 11,
+          "played": 12,
           "won": 1,
-          "drawn": 2,
+          "drawn": 3,
           "lost": 8,
           "goalDifference": -26,
-          "points": 5
+          "points": 6
         },
         {
           "position": 16,
           "name": "Indian Gymkhana",
-          "played": 11,
+          "played": 13,
           "won": 0,
           "drawn": 1,
-          "lost": 10,
-          "goalDifference": -45,
+          "lost": 12,
+          "goalDifference": -49,
           "points": 1
         }
       ],
-      "updatedAt": "2026-11-15T21:03:42.962400+00:00"
+      "updatedAt": "2026-12-13T03:08:00Z"
     },
     "midweek": {
       "division": "Division 1",
@@ -182,18 +182,18 @@
           "won": 4,
           "drawn": 1,
           "lost": 1,
-          "goalDifference": 7,
+          "goalDifference": 6,
           "points": 13
         },
         {
           "position": 2,
           "name": "Aloysius",
-          "played": 5,
-          "won": 3,
+          "played": 6,
+          "won": 4,
           "drawn": 1,
           "lost": 1,
-          "goalDifference": 4,
-          "points": 10
+          "goalDifference": 5,
+          "points": 13
         },
         {
           "position": 3,
@@ -212,7 +212,7 @@
           "won": 3,
           "drawn": 0,
           "lost": 3,
-          "goalDifference": 3,
+          "goalDifference": 2,
           "points": 9
         },
         {
@@ -228,133 +228,36 @@
         {
           "position": 6,
           "name": "The Cannon",
-          "played": 5,
+          "played": 7,
           "won": 2,
           "drawn": 2,
-          "lost": 1,
-          "goalDifference": 4,
+          "lost": 3,
+          "goalDifference": 2,
           "points": 8
         },
         {
           "position": 7,
           "name": "Karakocan",
-          "played": 6,
-          "won": 2,
+          "played": 5,
+          "won": 1,
           "drawn": 1,
           "lost": 3,
-          "goalDifference": 0,
-          "points": 7
+          "goalDifference": -2,
+          "points": 4
         },
         {
           "position": 8,
           "name": "St. Johns Deaf",
-          "played": 5,
+          "played": 6,
           "won": 1,
           "drawn": 0,
-          "lost": 4,
-          "goalDifference": -5,
+          "lost": 5,
+          "goalDifference": -10,
           "points": 3
         },
         {
           "position": 9,
           "name": "Nawfside F.C Northside Athletic FC",
-          "played": 5,
-          "won": 1,
-          "drawn": 0,
-          "lost": 4,
-          "goalDifference": -10,
-          "points": 3
-        }
-      ],
-      "updatedAt": "2026-11-15T20:51:36.010019+00:00"
-    },
-    "ogs": {
-      "division": "Division 3",
-      "source": "https://fulltime.thefa.com/index.html?league=695549151&selectedSeason=224702165&selectedDivision=954226676&selectedCompetition=0&selectedFixtureGroupKey=1_35824601",
-      "rows": [
-        {
-          "position": 1,
-          "name": "Camden United OG's",
-          "played": 5,
-          "won": 4,
-          "drawn": 1,
-          "lost": 0,
-          "goalDifference": 16,
-          "points": 13
-        },
-        {
-          "position": 2,
-          "name": "Fullback",
-          "played": 7,
-          "won": 3,
-          "drawn": 2,
-          "lost": 2,
-          "goalDifference": 6,
-          "points": 11
-        },
-        {
-          "position": 3,
-          "name": "Barrilete Cosmico",
-          "played": 7,
-          "won": 3,
-          "drawn": 2,
-          "lost": 2,
-          "goalDifference": 4,
-          "points": 11
-        },
-        {
-          "position": 4,
-          "name": "London Internationale",
-          "played": 6,
-          "won": 3,
-          "drawn": 0,
-          "lost": 3,
-          "goalDifference": -4,
-          "points": 9
-        },
-        {
-          "position": 5,
-          "name": "Barnet Deaf",
-          "played": 5,
-          "won": 2,
-          "drawn": 1,
-          "lost": 2,
-          "goalDifference": -2,
-          "points": 7
-        },
-        {
-          "position": 6,
-          "name": "Finsbury Park Mosque",
-          "played": 6,
-          "won": 2,
-          "drawn": 0,
-          "lost": 4,
-          "goalDifference": -9,
-          "points": 6
-        },
-        {
-          "position": 7,
-          "name": "Regent Legend",
-          "played": 3,
-          "won": 1,
-          "drawn": 0,
-          "lost": 2,
-          "goalDifference": 0,
-          "points": 3
-        },
-        {
-          "position": 8,
-          "name": "Slaughter & May",
-          "played": 5,
-          "won": 1,
-          "drawn": 0,
-          "lost": 4,
-          "goalDifference": -11,
-          "points": 3
-        },
-        {
-          "position": 9,
-          "name": "Jubba",
           "played": 0,
           "won": 0,
           "drawn": 0,
@@ -363,7 +266,104 @@
           "points": 0
         }
       ],
-      "updatedAt": "2026-11-15T20:51:36.010019+00:00"
+      "updatedAt": "2026-12-13T03:08:00Z"
+    },
+    "ogs": {
+      "division": "Division 3",
+      "source": "https://fulltime.thefa.com/index.html?league=695549151&selectedSeason=224702165&selectedDivision=954226676&selectedCompetition=0&selectedFixtureGroupKey=1_35824601",
+      "rows": [
+        {
+          "position": 1,
+          "name": "London Internationale",
+          "played": 9,
+          "won": 6,
+          "drawn": 0,
+          "lost": 3,
+          "goalDifference": 0,
+          "points": 18
+        },
+        {
+          "position": 2,
+          "name": "Camden United OG's",
+          "played": 7,
+          "won": 5,
+          "drawn": 1,
+          "lost": 1,
+          "goalDifference": 14,
+          "points": 16
+        },
+        {
+          "position": 3,
+          "name": "Barrilete Cosmico",
+          "played": 8,
+          "won": 3,
+          "drawn": 2,
+          "lost": 3,
+          "goalDifference": 3,
+          "points": 11
+        },
+        {
+          "position": 4,
+          "name": "Regent Legend",
+          "played": 6,
+          "won": 3,
+          "drawn": 0,
+          "lost": 3,
+          "goalDifference": 7,
+          "points": 9
+        },
+        {
+          "position": 5,
+          "name": "Finsbury Park Mosque",
+          "played": 7,
+          "won": 3,
+          "drawn": 0,
+          "lost": 4,
+          "goalDifference": -6,
+          "points": 9
+        },
+        {
+          "position": 6,
+          "name": "Fullback",
+          "played": 7,
+          "won": 2,
+          "drawn": 2,
+          "lost": 3,
+          "goalDifference": 2,
+          "points": 8
+        },
+        {
+          "position": 7,
+          "name": "Barnet Deaf",
+          "played": 6,
+          "won": 2,
+          "drawn": 1,
+          "lost": 3,
+          "goalDifference": -4,
+          "points": 7
+        },
+        {
+          "position": 8,
+          "name": "Jubba",
+          "played": 4,
+          "won": 2,
+          "drawn": 0,
+          "lost": 2,
+          "goalDifference": 0,
+          "points": 6
+        },
+        {
+          "position": 9,
+          "name": "Slaughter & May",
+          "played": 6,
+          "won": 1,
+          "drawn": 0,
+          "lost": 5,
+          "goalDifference": -16,
+          "points": 3
+        }
+      ],
+      "updatedAt": "2026-12-13T03:08:00Z"
     }
   },
   "errors": {}
