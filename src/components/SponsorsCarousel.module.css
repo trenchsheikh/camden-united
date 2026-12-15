@@ -3,15 +3,16 @@
   flex: 1 1 auto;
   min-width: 0;
   width: 100%;
-  max-width: 900px;
+  max-width: 1040px;
   margin-inline: auto;
   overflow: hidden;
-  mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent);
+  scrollbar-width: none;
+  mask-image: linear-gradient(to right, transparent, black 3%, black 97%, transparent);
 }
 
 .track {
   display: flex;
-  width: max(200%, 880px);
+  width: max(200%, 1200px);
   animation: sponsor-scroll 26s linear infinite;
 }
 
@@ -29,18 +30,18 @@
   display: flex;
   flex: 1 1 0;
   min-width: 0;
-  height: 48px;
-  padding-inline: 12px;
+  height: 66px;
+  padding-inline: 10px;
   align-items: center;
   justify-content: center;
 }
 
 .logo {
   display: block;
-  width: auto;
-  height: auto;
-  max-width: min(100%, 108px);
-  max-height: 34px;
+  width: 100%;
+  height: 100%;
+  max-width: 144px;
+  max-height: 50px;
   object-fit: contain;
 }
 
@@ -79,25 +80,43 @@
 }
 
 .staticStrip {
-  overflow-x: auto;
+  min-width: 0;
+  width: 100%;
 }
 
 .staticStrip .group {
-  min-width: 440px;
-  max-width: 900px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 1040px;
+  row-gap: 4px;
+}
+
+.viewport::-webkit-scrollbar {
+  display: none;
 }
 
 @media (min-width: 640px) {
-  .slot { height: 56px; }
-  .logo { max-width: min(100%, 130px); max-height: 40px; }
+  .track { width: max(200%, 1440px); }
+  .slot { height: 82px; padding-inline: 14px; }
+  .logo { max-width: 190px; max-height: 66px; }
+  .staticStrip .group { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .control { display: none; }
-  .viewport { overflow-x: auto; mask-image: none; }
+  .viewport { mask-image: none; }
   .track { width: 100%; animation: none; }
-  .track .group { flex: 0 0 100%; min-width: 440px; }
+  .track .group {
+    display: grid;
+    flex: 0 0 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 4px;
+  }
   .track .group[aria-hidden='true'] { display: none; }
+}
+
+@media (min-width: 640px) and (prefers-reduced-motion: reduce) {
+  .track .group { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 @keyframes sponsor-scroll {
