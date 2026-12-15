@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import { Check, Mail, ArrowUpRight } from 'lucide-react';
 import Link from 'next/link';
 
-import { sponsors } from '@/data/sponsors';
+import { SponsorLogoStrip } from '@/components/SponsorsCarousel';
 
 const PARTNER_EMAIL = 'lida@camdenunitedfc.com';
 const CAMDEN_ALGORITHM_URL = 'https://rsvp.withgoogle.com/events/camdenalgorithm/home';
@@ -146,27 +146,13 @@ export default function Partners() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="mb-20"
+          className="mb-12 md:mb-16"
         >
-          <h3 className="text-sm font-oswald font-bold uppercase tracking-widest text-gray-500 mb-8">
+          <h3 className="text-sm font-oswald font-bold uppercase tracking-widest text-gray-500 mb-3">
             Current Partners
           </h3>
-          <div className="flex flex-wrap items-center gap-6 md:gap-10 py-8 border-y border-gray-200">
-            {sponsors.map((partner) => (
-              <div
-                key={partner.name}
-                className="flex items-center justify-center min-h-[5.5rem]"
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={partner.src}
-                  alt={`${partner.name} logo`}
-                  width={partner.width}
-                  height={partner.height}
-                  className={`object-contain w-auto ${partner.className}`}
-                />
-              </div>
-            ))}
+          <div className="border-y border-gray-200 py-2">
+            <SponsorLogoStrip />
           </div>
         </motion.div>
 

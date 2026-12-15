@@ -1,0 +1,106 @@
+.viewport {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent);
+}
+
+.track {
+  display: flex;
+  width: max(200%, 880px);
+  animation: sponsor-scroll 26s linear infinite;
+}
+
+.group {
+  display: flex;
+  flex: 0 0 50%;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.slot {
+  display: flex;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 48px;
+  padding-inline: 12px;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 108px);
+  max-height: 34px;
+  object-fit: contain;
+}
+
+.control {
+  display: inline-flex;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  align-items: center;
+  justify-content: center;
+  color: #4b5563;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.control:hover {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.control:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.viewport[data-paused='true'] .track {
+  animation-play-state: paused;
+}
+
+@media (hover: hover) {
+  .viewport:hover .track {
+    animation-play-state: paused;
+  }
+}
+
+.staticStrip {
+  overflow-x: auto;
+}
+
+.staticStrip .group {
+  min-width: 440px;
+  max-width: 900px;
+}
+
+@media (min-width: 640px) {
+  .slot { height: 56px; }
+  .logo { max-width: min(100%, 130px); max-height: 40px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .control { display: none; }
+  .viewport { overflow-x: auto; mask-image: none; }
+  .track { width: 100%; animation: none; }
+  .track .group { flex: 0 0 100%; min-width: 440px; }
+  .track .group[aria-hidden='true'] { display: none; }
+}
+
+@keyframes sponsor-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}

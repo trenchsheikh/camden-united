@@ -16,8 +16,14 @@ const roboto = Roboto({
 export const metadata = {
   title: "Camden United FC",
   description: "United in Passion. Driven by Excellence.",
-  // App Router's favicon.ico, icon.png and apple-icon.png provide the
-  // correctly sized club crest to browsers and mobile home screens.
+  // Use the generated Camden United crest, not the framework default icon.
+  icons: {
+    icon: [
+      { url: "/favicon.ico?v=camden-crest", type: "image/x-icon" },
+      { url: "/icon.png?v=camden-crest", type: "image/png", sizes: "192x192" },
+    ],
+    apple: { url: "/apple-icon.png", sizes: "180x180", type: "image/png" },
+  },
 };
 
 export default function RootLayout({ children }) {
