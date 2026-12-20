@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:08:00Z",
+  "updatedAt": "2026-12-20T23:23:19.427531+00:00",
   "lastSuccessfulSunday": "2026-11-15",
   "teams": {
     "first": {
@@ -229,16 +229,26 @@
         },
         {
           "position": 3,
-          "name": "Camden United",
-          "played": 6,
+          "name": "The Cannon",
+          "played": 8,
           "won": 3,
-          "drawn": 1,
-          "lost": 2,
-          "goalDifference": -1,
-          "points": 10
+          "drawn": 2,
+          "lost": 3,
+          "goalDifference": 5,
+          "points": 11
         },
         {
           "position": 4,
+          "name": "Camden United",
+          "played": 7,
+          "won": 3,
+          "drawn": 1,
+          "lost": 3,
+          "goalDifference": -4,
+          "points": 10
+        },
+        {
+          "position": 5,
           "name": "Spartak London Whites",
           "played": 6,
           "won": 3,
@@ -248,34 +258,24 @@
           "points": 9
         },
         {
-          "position": 5,
+          "position": 6,
           "name": "Hackney Galacticos",
-          "played": 6,
+          "played": 7,
           "won": 3,
           "drawn": 0,
-          "lost": 3,
-          "goalDifference": -2,
+          "lost": 4,
+          "goalDifference": -5,
           "points": 9
-        },
-        {
-          "position": 6,
-          "name": "The Cannon",
-          "played": 7,
-          "won": 2,
-          "drawn": 2,
-          "lost": 3,
-          "goalDifference": 2,
-          "points": 8
         },
         {
           "position": 7,
           "name": "Karakocan",
-          "played": 5,
-          "won": 1,
+          "played": 6,
+          "won": 2,
           "drawn": 1,
           "lost": 3,
-          "goalDifference": -2,
-          "points": 4
+          "goalDifference": 1,
+          "points": 7
         },
         {
           "position": 8,
@@ -298,8 +298,7 @@
           "points": 0
         }
       ],
-      "updatedAt": "2026-12-13T03:08:00Z",
-      "sourceCheckedOn": "2026-12-13"
+      "updatedAt": "2026-12-20T23:23:19.427531+00:00"
     },
     "ogs": {
       "division": "Division 3",
@@ -400,5 +399,8 @@
       "sourceCheckedOn": "2026-12-13"
     }
   },
-  "errors": {}
+  "errors": {
+    "first": "First Team standings: Current Premier Division standings source unavailable",
+    "ogs": "ogs: The provider is blocking automatic retrieval"
+  }
 }
