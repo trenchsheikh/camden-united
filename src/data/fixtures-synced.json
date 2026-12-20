@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-15T20:38:38.126346+00:00",
+  "updatedAt": "2026-12-20T23:02:33.317238+00:00",
   "lastSuccessfulSunday": "2026-11-15",
   "teams": {
     "first": [
@@ -60,60 +60,37 @@
     ],
     "ogs": [
       {
-        "id": "ogs-2026-11-19-regent-legend-camden-united-og-s",
+        "id": "ogs-2027-01-04-camden-united-og-s-fullback",
         "team": "ogs",
-        "dateISO": "2026-11-19",
-        "date": "Thursday, 19 November 2026",
-        "home": "Regent Legend",
+        "dateISO": "2027-01-04",
+        "date": "Monday, 4 January 2027",
+        "home": "Camden United OG's",
+        "away": "Fullback",
+        "kickoff": "8:00 PM",
+        "venue": "Home",
+        "competition": "Division 3",
+        "played": false,
+        "ground": "Market Road Football Pitches"
+      },
+      {
+        "id": "ogs-2027-01-21-finsbury-park-mosque-camden-united-og-s",
+        "team": "ogs",
+        "dateISO": "2027-01-21",
+        "date": "Thursday, 21 January 2027",
+        "home": "Finsbury Park Mosque",
         "away": "Camden United OG's",
         "kickoff": "8:00 PM",
         "venue": "Away",
         "competition": "Division 3",
         "played": false,
         "ground": "Market Road Football Pitches"
-      },
-      {
-        "id": "ogs-2026-11-25-camden-united-og-s-spicegun-3rds",
-        "team": "ogs",
-        "dateISO": "2026-11-25",
-        "date": "Wednesday, 25 November 2026",
-        "home": "Camden United OG's",
-        "away": "Spicegun 3rds",
-        "kickoff": "6:00 PM",
-        "venue": "Home",
-        "competition": "Cup",
-        "played": false,
-        "ground": "Market Road Football Pitches"
-      },
-      {
-        "id": "ogs-2026-12-02-spicegun-fc-1st-camden-united-og-s",
-        "team": "ogs",
-        "dateISO": "2026-12-02",
-        "date": "Wednesday, 2 December 2026",
-        "home": "Spicegun FC 1st",
-        "away": "Camden United OG's",
-        "kickoff": "8:00 PM",
-        "venue": "Away",
-        "competition": "Cup",
-        "played": false,
-        "ground": "Market Road Football Pitches"
-      },
-      {
-        "id": "ogs-2026-12-15-camden-united-og-s-bloomsbury",
-        "team": "ogs",
-        "dateISO": "2026-12-15",
-        "date": "Tuesday, 15 December 2026",
-        "home": "Camden United OG's",
-        "away": "Bloomsbury",
-        "kickoff": "8:00 PM",
-        "venue": "Home",
-        "competition": "Cup",
-        "played": false,
-        "ground": "Market Road Football Pitches"
       }
     ]
   },
-  "errors": {},
+  "errors": {
+    "first": "Public text reader did not expose a fixture table; Public text reader did not expose a fixture table",
+    "midweek": "Public text reader did not expose a fixture table; Public text reader did not expose a fixture table"
+  },
   "results": {
     "first": [
       {
